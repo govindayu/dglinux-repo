@@ -1,0 +1,5 @@
+# paketi se objavljuju kao GitHub izdanje (packaging/publish-release.sh), ne u gitu
+x86_64/
+# rezervne kopije koje pravi repo-add
+*.old
+*.old.sig
